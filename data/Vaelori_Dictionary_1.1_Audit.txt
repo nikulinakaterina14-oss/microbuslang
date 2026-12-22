@@ -1,0 +1,39 @@
+VAELORI DICTIONARY 1.1 — AUDIT REPORT
+============================================
+
+Source: М. В. Климова. Орфографический словарь современного русского языка.
+Москва: Аделант, 2014. PDF: 801 pages.
+
+COUNTS
+Main-section unique headwords: 61696
+Personal names: 336
+Patronymic forms: 350
+Unique Russian source forms after de-duplication: 62369
+Already present in Vælori v1.0 / function-word inventory: 977
+Newly coined Vælori entries: 61392
+Original v1.0 dictionary entries retained: 1000
+Total dictionary entries in v1.1: 62392
+
+EXTRACTION SCOPE
+- Main bold headwords: PDF pages 8–770.
+- Personal names: PDF pages 771–775.
+- Patronymic forms explicitly printed in parentheses: PDF pages 771–773.
+- Pages 776–800 are spelling rules and examples, not headword lists, so they were not mined as independent lexemes.
+- Inflectional forms supplied after headwords (case forms, verb forms, grammatical endings) were not converted to separate roots; Vælori morphology handles grammatical changes.
+- Repeated spellings were reduced to one Russian entry with merged source-page references.
+- Wrapped headwords were reassembled; the expression “рок- и поп-музыка” was retained as a phrase.
+- Parenthetical short variants were expanded: “если бы / если б”, “замучить / замучиться”, “изволь / извольте”, “навряд ли”.
+
+MAPPING AND CONSISTENCY
+- All original v1.0 Vælori forms are retained unchanged.
+- All generated forms are unique CVCVCV strings in the existing Vælori alphabet.
+- No generated Vælori form collides with existing dictionary, function-word, or numeral forms.
+- Existing Russian-to-Vælori matches reuse the canonical v1.0 form.
+- “что” is mapped to the existing interrogative form “koi”; “ke” remains the subordinate conjunction.
+
+IMPORTANT SEMANTIC LIMITATION
+The source is an orthographic dictionary. It primarily provides spellings and grammatical forms, not definitions or sense explanations for every headword. Therefore, for words absent from v1.0, the generated Vælori forms are unique invented lexical equivalents assigned to the source lemmas; they are not independently sense-verified translations. Before production use, semantic definitions, parts of speech, polysemy, register, and domain labels should be enriched and reviewed.
+
+FILES
+- Vaelori_Dictionary_1.1.csv: import-friendly flat dictionary.
+- Vaelori_Language_Data_1.1.json: structured language data, including v1.0 grammar and v1.1 dictionary.
